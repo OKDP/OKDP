@@ -22,7 +22,7 @@ Modular, sovereign, and community-driven.
 OKDP is structured around two complementary layers:
 
 - **Data Platform**: A curated catalog of battle-tested open-source data tools. Each component is independently deployable, with no lock-in to the Control Plane.
-- **Control Plane**: A unified management layer ([OKDP Server](https://github.com/OKDP/okdp-server) + [OKDP UI](https://github.com/OKDP/okdp-ui)) for deploying, configuring, and monitoring platform components across one or multiple clusters.
+- **Control Plane**: A unified management layer ([OKDP Server](https://github.com/OKDP/okdp-control-plane-server) + [OKDP UI](https://github.com/OKDP/okdp-control-plane-ui)) for deploying, configuring, and monitoring platform components across one or multiple clusters.
 
 ---
 
