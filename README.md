@@ -46,8 +46,8 @@ The OKDP Control Plane provides a unified interface to deploy, configure, and mo
 
 | Component   | Description                                                                                                      | Repo                                               |
 | ----------- | ---------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| OKDP Server | REST API backend for managing deployments, clusters, projects, GitOps repositories, and package catalogs         | [okdp-server](https://github.com/OKDP/okdp-control-plane-server) |
-| OKDP UI     | Web interface for deploying and monitoring all OKDP services, with GitOps and direct Kubernetes deployment modes | [okdp-ui](https://github.com/OKDP/okdp-control-plane-ui)         |
+| OKDP Server | REST API backend for managing deployments, clusters, projects, GitOps repositories, and package catalogs         | [okdp-control-plane-server](https://github.com/OKDP/okdp-control-plane-server) |
+| OKDP UI     | Web interface for deploying and monitoring all OKDP services, with GitOps and direct Kubernetes deployment modes | [okdp-control-plane-ui](https://github.com/OKDP/okdp-control-plane-ui)         |
 
 > The Control Plane is optional. All Data Platform components can be deployed independently via Helm without it.
 
